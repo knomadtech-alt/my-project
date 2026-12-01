@@ -1,0 +1,9 @@
+data/*.csv
+__pycache__/
+.venv/
+predictions.csv
+explanations.csv
+demo.html
+demo_ru.png
+demo_kz.png
+model.joblib

@@ -1,0 +1,27 @@
+{
+  "cold_start_48_assets": {
+    "baseline": {
+      "AP": 0.7555962639758034,
+      "macro_F1": 0.4289252543122512
+    },
+    "model": {
+      "AP": 0.8736897391261874,
+      "macro_F1": 0.6994708994708995
+    },
+    "positive_rows": 51,
+    "rows": 2400
+  },
+  "heldout_workshop": {
+    "baseline": {
+      "AP": 0.7923487808388556,
+      "macro_F1": 0.4552775036646004
+    },
+    "model": {
+      "AP": 0.8618582196076423,
+      "macro_F1": 0.8111999111999112
+    },
+    "positive_rows": 90,
+    "rows": 3000
+  },
+  "causal_prefix_check": "PASS"
+}
